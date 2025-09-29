@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  rabbitmq:
+    image: rabbitmq:management
+    container_name: rabbitmq
+    ports:
+      - "32799:4369"
+      - "32798:5671"
+      - "32775:5672"
+      - "32796:15691"
+      - "32795:15692"
+      - "32794:25672"
+      - "15672:15672"
+    restart: always
